@@ -1,0 +1,67 @@
+[
+  {
+    "level": 1,
+    "prefix": "Varia Suit",
+    "charName": "Samus",
+    "surname": "Aran",
+    "description": "Intergalactic bounty hunter raised by birds. \nMight & Speed +0.5% per level",
+    "price": 5136,
+    "walkingFrames": 10,
+    "maxHp": 200,
+    "regen": 0,
+    "armor": 1,
+    "moveSpeed": 1.2,
+    "power": 1,
+    "area": 1,
+    "speed": 1.1,
+    "duration": 1,
+    "amount": 0,
+    "cooldown": 1,
+    "luck": 1,
+    "growth": 1,
+    "greed": 1,
+    "curse": 1,
+    "magnet": 0,
+    "revivals": 0,
+    "rerolls": 0,
+    "skips": 0,
+    "banish": 0,
+    "charm": 0,
+    "spriteName": "SamusAran_01.png",
+    "onEveryLevelUp": {
+      "power": 0.005,
+      "speed": 0.005
+    },
+    "spriteAnims": {
+      "rangedAttack": {
+        "spriteName": "SamusAran_projectile01.png",
+        "framesNumber": 2,
+        "frameRate": 8
+      },
+      "meleeAttack": {
+        "spriteName": "SamusAran_melee01.png",
+        "framesNumber": 2,
+        "frameRate": 8
+      }
+    },
+    "startingWeapon": "FB_FULLAUTO",
+    "weakenStartingEvolution": true,
+    "autoSetBodyOffset": true
+  },
+  {
+    "level": 20,
+    "growth": 1
+  },
+  {
+    "level": 21,
+    "growth": -1
+  },
+  {
+    "level": 40,
+    "growth": 1
+  },
+  {
+    "level": 41,
+    "growth": -1
+  }
+]
