@@ -1,0 +1,132 @@
+[
+  {
+    "level": 1,
+    "charName": "Vegeta",
+    "description": "You aren't dealing with the average Saiyan warrior anymore...",
+    "startingWeapon": "TP_LAPISTE1",
+    "spriteName": "vegeta_idle01.png",
+    "characterController": "TP_Morris_Character",
+    "walkingFrames": 2,
+    "maxHp": 120,
+    "regen": 0.2,
+    "armor": 2,
+    "moveSpeed": 1.125,
+    "power": 1.2,
+    "area": 1,
+    "speed": 1.25,
+    "duration": 1,
+    "amount": 0,
+    "cooldown": 0.9,
+    "luck": 0.8,
+    "growth": 1.1,
+    "greed": 1,
+    "curse": 1.15,
+    "magnet": 0,
+    "revivals": 0,
+    "rerolls": 0,
+    "skips": 0,
+    "banish": 0,
+    "charm": 0,
+    "alwaysLoopWalkingAnimation": true,
+    "skins": [
+      {
+        "name": "Vegeta",
+        "unlocked": true,
+        "spriteName": "vegeta_walk01.png",
+        "prefix": "Sayain Prince",
+        "walkingFrames": 2,
+        "startingWeapon": "EME_KICK1",
+        "alwaysLoopWalkingAnimation": true,
+        "exWeapons": [
+          "TP_LAPISTE1"
+        ],
+        "onEveryLevelUp": {
+          "armor": 0.05,
+          "moveSpeed": 0.01
+        },
+        "spriteAnims": {
+          "idleAnimation": {
+            "spriteName": "vegeta_idle01.png",
+            "framesNumber": 2,
+            "frameRate": 4
+          },
+          "rangedAttack": {
+            "spriteName": "vegeta_projectile01.png",
+            "framesNumber": 2,
+            "frameRate": 8
+          },
+          "magicAttack": {
+            "spriteName": "vegeta_magic01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "meleeAttack": {
+            "spriteName": "vegeta_melee01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "specialAnimation": {
+            "spriteName": "vegeta_special01.png",
+            "framesNumber": 3,
+            "frameRate": 8
+          }
+        }
+      },
+      {
+        "name": "Vegeta",
+        "unlocked": true,
+        "spriteName": "ssj_vegeta_walk01.png",
+        "prefix": "Super Sayain",
+        "walkingFrames": 2,
+        "startingWeapon": "MAGIC_MISSILE",
+        "alwaysLoopWalkingAnimation": true,
+        "exWeapons": [
+          "TP_LAPISTE1"
+        ],
+        "maxHp": 120,
+        "regen": 0,
+        "armor": 1,
+        "moveSpeed": 1.35,
+        "power": 1.65,
+        "area": 1.25,
+        "speed": 1.25,
+        "cooldown": 0.75,
+        "amount": 1,
+        "luck": 0.7,
+        "growth": 1.2,
+        "curse": 1.35,
+        "onEveryLevelUp": {
+          "power": 0.01,
+          "cooldown": -0.005
+        },
+        "spriteAnims": {
+          "idleAnimation": {
+            "spriteName": "ssj_vegeta_idle01.png",
+            "framesNumber": 2,
+            "frameRate": 8
+          },
+          "rangedAttack": {
+            "spriteName": "ssj_vegeta_projectile01.png",
+            "framesNumber": 2,
+            "frameRate": 8
+          },
+          "magicAttack": {
+            "spriteName": "ssj_vegeta_magic01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "meleeAttack": {
+            "spriteName": "ssj_vegeta_melee01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "specialAnimation": {
+            "spriteName": "ssj_vegeta_special01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          }
+        }
+      }
+    ]
+  }
+]

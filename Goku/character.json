@@ -1,0 +1,133 @@
+[
+  {
+    "level": 1,
+    "charName": "Goku",
+    "description": "The Super Sayain from Earth.",
+    "startingWeapon": "EME_PUNCH1",
+    "spriteName": "goku_idle01.png",
+    "characterController": "FB_Lucia",
+    "walkingFrames": 2,
+    "maxHp": 130,
+    "regen": 0.4,
+    "armor": 1,
+    "moveSpeed": 1.25,
+    "power": 1.15,
+    "area": 1.1,
+    "speed": 1.2,
+    "duration": 1,
+    "amount": 0,
+    "cooldown": 0.95,
+    "luck": 1.2,
+    "growth": 1.15,
+    "greed": 1,
+    "curse": 1.1,
+    "magnet": 0,
+    "revivals": 0,
+    "rerolls": 0,
+    "skips": 0,
+    "banish": 0,
+    "charm": 0,
+    "alwaysLoopWalkingAnimation": true,
+    "skins": [
+      {
+        "name": "Goku",
+        "unlocked": true,
+        "spriteName": "goku_walk01.png",
+        "prefix": "World's Strongest",
+        "walkingFrames": 2,
+        "startingWeapon": "EME_PUNCH1",
+        "alwaysLoopWalkingAnimation": true,
+        "exWeapons": [
+          "EME_KICK1"
+        ],
+        "onEveryLevelUp": {
+          "growth": 0.002
+        },
+        "spriteAnims": {
+          "idleAnimation": {
+            "spriteName": "goku_idle01.png",
+            "framesNumber": 2,
+            "frameRate": 4
+          },
+          "rangedAttack": {
+            "spriteName": "goku_projectile01.png",
+            "framesNumber": 1,
+            "frameRate": 8
+          },
+          "magicAttack": {
+            "spriteName": "goku_magic01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "meleeAttack": {
+            "spriteName": "goku_melee01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "specialAnimation": {
+            "spriteName": "goku_special01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          }
+        }
+      },
+      {
+        "name": "Goku",
+        "unlocked": true,
+        "spriteName": "ssj_goku_walk01.png",
+        "prefix": "Super Sayain",
+        "walkingFrames": 2,
+        "startingWeapon": "FB_LASER",
+        "alwaysLoopWalkingAnimation": true,
+        "exWeapons": [
+          "EME_PUNCH1"
+        ],
+        "maxHp": 160,
+        "regen": 0.2,
+        "armor": 2,
+        "moveSpeed": 1.45,
+        "power": 1.6,
+        "area": 1.35,
+        "speed": 1.4,
+        "cooldown": 0.8,
+        "amount": 1,
+        "luck": 1.15,
+        "growth": 1.3,
+        "curse": 1.25,
+        "extraArcanas": [
+          "T09_DIVINEBLOODLINE"
+        ],
+        "addedSkillCards": [
+          "SUB_SKIP_ROSARY"
+        ],
+        "spriteAnims": {
+          "idleAnimation": {
+            "spriteName": "ssj_goku_idle01.png",
+            "framesNumber": 2,
+            "frameRate": 8
+          },
+          "rangedAttack": {
+            "spriteName": "ssj_goku_projectile01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "magicAttack": {
+            "spriteName": "ssj_goku_magic01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "meleeAttack": {
+            "spriteName": "ssj_goku_melee01.png",
+            "framesNumber": 4,
+            "frameRate": 8
+          },
+          "specialAnimation": {
+            "spriteName": "ssj_goku_special01.png",
+            "framesNumber": 5,
+            "frameRate": 8
+          }
+        }
+      }
+    ]
+  }
+]
